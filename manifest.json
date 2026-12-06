@@ -1,0 +1,29 @@
+{
+  "slug": "bling-fiscal-compliance-ncm-auditor",
+  "name": "Bling Fiscal Compliance & NCM Auditor",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • Fiscal Automation",
+  "pitch_summary": "Automatiza a auditoria preventiva de tributação cruzando o NCM do produto com a tabela IBPT vigente, bloqueando a emissão de NF-e com CFOP ou alíquota de ICMS/PIS/COFINS incorretos para evitar multas fiscais.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "validate_ncm_cest_compliance",
+    "calculate_tax_simulation",
+    "sync_fiscal_classification_update"
+  ],
+  "sample_payload": {
+    "product_id": "987654321",
+    "ncm_code": "8517.12.31",
+    "origin_state": "SP",
+    "destination_state": "RJ",
+    "is_simples_nacional": true,
+    "gross_price": 250.0,
+    "apply_automatic_fix": false
+  },
+  "scopes": [
+    "produtos.read",
+    "produtos.write",
+    "notas_fiscais.read",
+    "notas_fiscais.write"
+  ],
+  "payment_url": "https://buy.stripe.com/6oUaEZdAtf4C4y09sf9N00t"
+}
